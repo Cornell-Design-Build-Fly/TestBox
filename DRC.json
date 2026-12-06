@@ -1,0 +1,198 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-01T10:07:48",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [],
+    "source": "TestBox.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 29 [GND] of A1",
+                    "pos": {
+                        "x": 137.24,
+                        "y": 79.54
+                    },
+                    "uuid": "950e64b4-6b82-4745-87a6-976dfd856e72"
+                },
+                {
+                    "description": "PTH pad 4 [GND] of A1",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 84.62
+                    },
+                    "uuid": "8a2e21cd-3ef5-4ed3-9a49-814c2feafc2d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Rectangle [GND] on F.Cu",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 91.25
+                    },
+                    "uuid": "e755d7de-cc93-46d6-86fc-b7fd3d4565ba"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of SW2",
+                    "pos": {
+                        "x": 148.75,
+                        "y": 91.25
+                    },
+                    "uuid": "d2762cda-dfb9-4b5a-9bf1-9956f73a1973"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of SW1",
+                    "pos": {
+                        "x": 148.75,
+                        "y": 81.5
+                    },
+                    "uuid": "75da6469-93fe-4587-bb6c-0339119b40d9"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 5.5400 mm",
+                    "pos": {
+                        "x": 147.0,
+                        "y": 77.04
+                    },
+                    "uuid": "2c483533-93d1-4573-a27f-902f944aad33"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of SW3",
+                    "pos": {
+                        "x": 148.75,
+                        "y": 101.25
+                    },
+                    "uuid": "4a25c092-c5c6-41f6-8d07-0d9c104622d4"
+                },
+                {
+                    "description": "Rectangle [GND] on F.Cu",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 101.25
+                    },
+                    "uuid": "aa6419a9-7a1b-479b-91eb-e3593e58cf5a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(A1-D3)] of SW2",
+                    "pos": {
+                        "x": 142.25,
+                        "y": 95.75
+                    },
+                    "uuid": "149457cb-193f-466b-9890-62a3c9db3b5f"
+                },
+                {
+                    "description": "Track [Net-(A1-D3)] on F.Cu, length 2.5000 mm",
+                    "pos": {
+                        "x": 148.75,
+                        "y": 95.75
+                    },
+                    "uuid": "85743189-7671-4db6-98c8-d6274188f2de"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [Net-(A1-D2)] on F.Cu, length 3.2500 mm",
+                    "pos": {
+                        "x": 148.75,
+                        "y": 86.0
+                    },
+                    "uuid": "c2037f0f-f2bb-4a2f-afab-7d8e304afee3"
+                },
+                {
+                    "description": "PTH pad 2 [Net-(A1-D2)] of SW1",
+                    "pos": {
+                        "x": 142.25,
+                        "y": 86.0
+                    },
+                    "uuid": "153fa55e-9770-46b0-b453-5a98dbc16b39"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [Net-(A1-D4)] on F.Cu, length 2.0000 mm",
+                    "pos": {
+                        "x": 148.75,
+                        "y": 105.75
+                    },
+                    "uuid": "ec9e33dc-884c-4d14-9c7c-58d7493b0c33"
+                },
+                {
+                    "description": "PTH pad 2 [Net-(A1-D4)] of SW3",
+                    "pos": {
+                        "x": 142.25,
+                        "y": 105.75
+                    },
+                    "uuid": "13296efb-38fb-4fed-ae16-0bd40c130417"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": []
+}
